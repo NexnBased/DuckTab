@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DuckTab</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="js/search.js" defer></script>
+  <script src="js/time.js" defer></script>
+  <script src="js/greeting.js" defer></script>
+  <script src="js/search.js" defer></script>
+  <script src="js/modal.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <p>DuckTab</p>
+    <p>
+      <span id="date"></span>
+      <span id="time"></span>
+    </p>
+  </header>
+
+  <main>
+    <section>
+      <h1 class="greeting-container">
+        <span id="greeting"></span>
+        <span id="usernameDisplay"></span>!
+      </h1>
+    </section>
+    <section>
+      <form id="searchForm">
+        <input type="text" id="searchInput" placeholder="Search" autocomplete="off" autofocus required>
+        <button type="submit">Search</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <button id="settings-trigger" class="settings-trigger">O</button>
+    <section class="settings">
+      <div>
+        <label for="username">Your Name</label>
+        <input type="text" name="username" id="username" placeholder="name here">
+      </div>
+      <div>
+        <label for="engines">Search Engines</label>
+        <select name="engines" id="selectEngine">
+          <option value="google">Google</option>
+          <option value="duckduckgo">DuckDuckGo</option>
+          <option value="Bing">Bing</option>
+        </select>
+      </div>
+      <div>
+        <label for="resetbutton">Reset Settings</label>
+        <button name="resetbutton" onclick="resetButton()">Reset</button>
+      </div>
+    </section>
+  </footer>
+</body>
+
+</html>
