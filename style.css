@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Lato&display=swap');
 
-@import url('css/footer.css');
+@import url('css/search.css');
 
 * {
   margin: 0;
@@ -16,4 +16,147 @@ body {
   align-items: center;
   flex-direction: column;
   justify-content: space-between;
+}
+
+main {
+  width: 100%;
+  height: 80%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+footer {
+  width: 100%;
+  height: 20%;
+}
+
+footer>button.settings-trigger {
+  right: 10px;
+  bottom: 10px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: rgb(20, 20, 20);
+  border: none;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.164);
+  cursor: pointer;
+  transition-duration: .3s;
+  overflow: hidden;
+  position: absolute;
+}
+
+footer>button.settings-trigger>svg.svgIcon {
+  width: 28px;
+  transition-duration: .3s;
+}
+
+footer>button.settings-trigger>svg.svgIcon path {
+  fill: white;
+}
+
+footer>button.settings-trigger:hover {
+  width: 140px;
+  border-radius: 50px;
+  transition-duration: .3s;
+  background-color: rgb(198, 219, 39);
+  align-items: center;
+}
+
+footer>button.settings-trigger:hover svg.svgIcon {
+  width: 50px;
+  transition-duration: .3s;
+  transform: translateY(60%);
+}
+
+footer>button.settings-trigger::before {
+  position: absolute;
+  top: -20px;
+  content: "Settings";
+  color: white;
+  transition-duration: .3s;
+  font-size: 2px;
+}
+
+footer>button.settings-trigger:hover::before {
+  font-size: 13px;
+  opacity: 1;
+  transform: translateY(30px);
+  transition-duration: .3s;
+}
+
+footer>section.settings {
+  inset: 0;
+  color: white;
+  margin: auto;
+  gap: 16px;
+  display: none;
+  z-index: 9999;
+  padding: 20px;
+  position: fixed;
+  max-height: 85vh;
+  overflow-y: auto;
+  width: fit-content;
+  border-radius: 12px;
+  height: fit-content;
+  flex-direction: column;
+  background: #121212;
+}
+
+footer>section.settings.open {
+  display: flex;
+}
+
+footer:has(> section.settings.open)::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+}
+
+footer>section.settings>div {
+  display: flex;
+  align-items: left;
+  flex-direction: column;
+}
+
+footer>section.settings>div>label {
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+footer>section.settings>div>input {
+  height: 25px;
+  min-width: 150px;
+  padding: 4px;
+  border: none;
+  border-radius: 4px;
+}
+
+footer>section.settings>div>select {
+  height: 30px;
+  border: none;
+  border-radius: 4px;
+}
+
+footer>section.settings>div>button {
+  height: 30px;
+  border: none;
+  background: #e7e7e7;
+  transition: all 0.2s ease-out;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+footer>section.settings>div>button:hover {
+  color: white;
+  background: #9e3737;
+  transform: scale(0.95);
 }
